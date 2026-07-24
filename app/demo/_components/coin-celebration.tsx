@@ -1,7 +1,7 @@
 // Import necessary dependencies from React and Framer Motion
 import React, { useState, useEffect, useCallback } from 'react';
 import { motion } from 'framer-motion';
-import { COIN_IMG } from '../App.jsx'
+import { COIN_IMG } from '../page.tsx'
 
 // Main component that handles the coin celebration animation
 // Props:
